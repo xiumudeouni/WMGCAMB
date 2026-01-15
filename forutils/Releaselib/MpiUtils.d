@@ -1,1 +1,1 @@
-mpiutils.mod MpiUtils.o MpiUtils.o: ../MpiUtils.f90
+mpiutils.mod MpiUtils.o: ../MpiUtils.f90

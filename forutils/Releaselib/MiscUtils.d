@@ -1,1 +1,1 @@
-miscutils.mod MiscUtils.o MiscUtils.o: ../MiscUtils.f90
+miscutils.mod MiscUtils.o: ../MiscUtils.f90

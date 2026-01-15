@@ -40,7 +40,6 @@ camb.egg-info/top_level.txt
 camb/tests/__init__.py
 camb/tests/camb_test.py
 camb/tests/hmcode_test.py
-docs/README_pypi.rst
 fortran/DarkAge21cm.f90
 fortran/DarkEnergyFluid.f90
 fortran/DarkEnergyInterface.f90
@@ -63,6 +62,7 @@ fortran/cmbmain.f90
 fortran/config.f90
 fortran/constants.f90
 fortran/cosmorec.f90
+fortran/equations copy.f90
 fortran/equations.f90
 fortran/halofit.f90
 fortran/hyrec.f90
